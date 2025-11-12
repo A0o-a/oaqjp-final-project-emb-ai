@@ -1,0 +1,45 @@
+RANDOM FOREST CLASSIFIER TRAINING LOG
+==================================================
+
+Training Date: 2025-11-12 17:40:57.783361
+
+DATASET INFORMATION
+--------------------
+Total samples: 100
+Training samples: 80
+Test samples: 20
+Features: ['Capacity_GW', 'Tendering_Year', 'Region_encoded']
+
+MODEL PARAMETERS
+--------------------
+n_estimators: 100
+max_depth: None
+random_state: 42
+
+PERFORMANCE METRICS
+--------------------
+Accuracy: 0.4500
+
+CLASSIFICATION REPORT
+--------------------
+              precision    recall  f1-score   support
+
+       Solar       0.38      0.33      0.35         9
+        Wind       0.50      0.55      0.52        11
+
+    accuracy                           0.45        20
+   macro avg       0.44      0.44      0.44        20
+weighted avg       0.44      0.45      0.45        20
+
+
+CONFUSION MATRIX
+--------------------
+[[3 6]
+ [5 6]]
+
+FEATURE IMPORTANCE
+--------------------
+       feature  importance
+   Capacity_GW    0.500757
+Region_encoded    0.278859
+Tendering_Year    0.220383

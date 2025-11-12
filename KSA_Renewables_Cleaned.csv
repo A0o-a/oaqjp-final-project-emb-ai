@@ -1,0 +1,101 @@
+project_name,Type,Region,Capacity_GW,Tendering_Year,Expected_Commissioning_Year,Status
+Project_0,Solar,Jazan,0.25400300986499785,2022,2022,Installed
+Project_1,Wind,Makkah,3.2184110151925243,2018,2017,Installed
+Project_2,Solar,Makkah,1.640344307274001,2015,2017,Installed
+Project_3,Solar,Aseer,2.5919963867070437,2022,2022,Tendered
+Project_4,Solar,Makkah,4.547075722237856,2018,2021,Tendered
+Project_5,Wind,Makkah,1.3215319228294875,2020,2018,Installed
+Project_6,Solar,Al-Qassim,2.110876322874586,2022,2024,Tendered
+Project_7,Solar,Aseer,3.8022005788609388,2018,2025,Installed
+Project_8,Solar,Al-Qassim,1.2211110109089502,2017,2021,Installed
+Project_9,Wind,Jazan,0.47720155816108567,2023,2025,Under Construction
+Project_10,Solar,Hail,1.5197821192774634,2017,2025,Tendered
+Project_11,Solar,Jazan,0.8899843075446217,2023,2021,Installed
+Project_12,Solar,Hail,4.655518496478608,2016,2016,Installed
+Project_13,Solar,Al-Qassim,4.059789859865643,2016,2019,Tendered
+Project_14,Wind,Jazan,3.203678406901075,2016,2025,Under Construction
+Project_15,Solar,Aseer,4.370156891919817,2020,2021,Under Construction
+Project_16,Wind,Riyadh,4.037993176805661,2017,2021,Installed
+Project_17,Wind,Al-Qassim,1.0141932885415756,2023,2020,Tendered
+Project_18,Wind,Hail,4.473539092600891,2018,2016,Under Construction
+Project_19,Solar,Madinah,2.742776985386689,2015,2023,Tendered
+Project_20,Wind,Hail,4.056456760303907,2018,2020,Tendered
+Project_21,Solar,Madinah,4.490847369625117,2015,2020,Installed
+Project_22,Wind,Makkah,1.6582170273621333,2019,2022,Under Construction
+Project_23,Wind,Jazan,0.6392544301856161,2018,2019,Installed
+Project_24,Wind,Madinah,1.2168822964555144,2022,2021,Under Construction
+Project_25,Wind,Hail,2.192828164268656,2022,2019,Under Construction
+Project_26,Wind,Makkah,4.108272353020216,2021,2018,Under Construction
+Project_27,Wind,Riyadh,4.3175798579560825,2017,2022,Under Construction
+Project_28,Wind,Aseer,0.13406543960283446,2015,2023,Under Construction
+Project_29,Wind,Aseer,2.602661782630072,2015,2019,Tendered
+Project_30,Solar,Aseer,2.1453139154290173,2017,2017,Installed
+Project_31,Solar,Madinah,1.1883282713065784,2020,2025,Tendered
+Project_32,Wind,Riyadh,0.6873402999350458,2021,2018,Under Construction
+Project_33,Wind,Madinah,1.7543143398777772,2020,2016,Installed
+Project_34,Wind,Jazan,4.720257549171344,2020,2023,Under Construction
+Project_35,Solar,Madinah,1.6836943669017008,2020,2018,Installed
+Project_36,Wind,Riyadh,2.6420740465424943,2017,2025,Tendered
+Project_37,Solar,Riyadh,3.5447928985863717,2020,2022,Installed
+Project_38,Solar,Jazan,1.8817850516585408,2022,2025,Installed
+Project_39,Solar,Riyadh,4.861732205332707,2016,2020,Installed
+Project_40,Solar,Hail,4.815991745216345,2019,2025,Installed
+Project_41,Solar,Riyadh,1.3337332495442846,2015,2020,Installed
+Project_42,Wind,Aseer,2.536517678872689,2015,2022,Under Construction
+Project_43,Wind,Hail,1.5743037181021715,2019,2024,Installed
+Project_44,Wind,Hail,1.4957184224495914,2017,2020,Installed
+Project_45,Wind,Jazan,0.2807460420372107,2018,2016,Tendered
+Project_46,Wind,Eastern,3.086865236501495,2017,2025,Installed
+Project_47,Solar,Eastern,2.5631272138214216,2015,2025,Tendered
+Project_48,Wind,Riyadh,0.3522458811249478,2015,2016,Under Construction
+Project_49,Wind,Hail,1.4653676747593962,2019,2017,Installed
+Project_50,Solar,Eastern,4.550502841236603,2020,2021,Tendered
+Project_51,Wind,Eastern,1.273853264268165,2017,2024,Tendered
+Project_52,Solar,Riyadh,0.8099848732469932,2023,2023,Under Construction
+Project_53,Wind,Eastern,2.498318525360059,2019,2020,Installed
+Project_54,Solar,Madinah,4.929687225141944,2022,2016,Installed
+Project_55,Wind,Makkah,1.2860708304063522,2015,2022,Tendered
+Project_56,Wind,Jazan,3.393464182288805,2019,2020,Installed
+Project_57,Solar,Makkah,3.8319361151107163,2017,2021,Tendered
+Project_58,Solar,Riyadh,1.2644239655627585,2015,2022,Installed
+Project_59,Solar,Aseer,3.6682601081981123,2018,2018,Tendered
+Project_60,Solar,Jazan,1.902137350324341,2019,2025,Installed
+Project_61,Solar,Riyadh,3.19829856990854,2021,2018,Under Construction
+Project_62,Solar,Hail,3.2042955827283843,2015,2020,Installed
+Project_63,Solar,Aseer,2.725295951966317,2017,2021,Installed
+Project_64,Solar,Makkah,0.5424198732666007,2016,2024,Under Construction
+Project_65,Wind,Riyadh,4.192982228387266,2023,2020,Installed
+Project_66,Wind,Hail,1.6718223183615057,2024,2016,Under Construction
+Project_67,Solar,Jazan,1.0139407009592858,2020,2019,Installed
+Project_68,Wind,Jazan,0.2997981936183432,2024,2020,Tendered
+Project_69,Wind,Al-Qassim,2.995375421622385,2017,2025,Tendered
+Project_70,Wind,Hail,3.420065373027184,2022,2025,Installed
+Project_71,Wind,Madinah,0.18128036174649514,2022,2020,Installed
+Project_72,Solar,Eastern,2.609255985666477,2016,2022,Installed
+Project_73,Wind,Aseer,1.2098292984698962,2020,2019,Tendered
+Project_74,Solar,Hail,3.2613466730063045,2021,2016,Installed
+Project_75,Wind,Al-Qassim,0.9543955021244581,2016,2020,Tendered
+Project_76,Wind,Eastern,3.4855949167020834,2024,2022,Under Construction
+Project_77,Wind,Eastern,1.9950031968726336,2016,2025,Tendered
+Project_78,Solar,Riyadh,4.689976944809999,2024,2025,Tendered
+Project_79,Wind,Eastern,0.773852626315367,2015,2021,Under Construction
+Project_80,Solar,Madinah,1.771225120146267,2022,2020,Tendered
+Project_81,Wind,Jazan,0.6560202540788864,2015,2019,Installed
+Project_82,Solar,Al-Qassim,4.630998729564958,2023,2017,Installed
+Project_83,Wind,Eastern,4.398962831566807,2020,2019,Tendered
+Project_84,Solar,Riyadh,1.3639139758042627,2021,2025,Installed
+Project_85,Solar,Madinah,3.3339218255674776,2024,2025,Tendered
+Project_86,Wind,Makkah,4.104388780985958,2021,2018,Installed
+Project_87,Solar,Jazan,2.8204839768373655,2024,2025,Installed
+Project_88,Wind,Jazan,2.695287833944432,2017,2016,Tendered
+Project_89,Wind,Al-Qassim,1.2850762254122134,2016,2023,Installed
+Project_90,Wind,Jazan,0.5562035622489062,2023,2020,Tendered
+Project_91,Wind,Eastern,4.496357213971301,2022,2019,Installed
+Project_92,Wind,Riyadh,4.51204848010032,2024,2023,Installed
+Project_93,Wind,Jazan,3.2021971406390133,2021,2022,Under Construction
+Project_94,Wind,Jazan,1.7612459761386334,2023,2017,Under Construction
+Project_95,Wind,Makkah,1.8111269156020386,2018,2016,Tendered
+Project_96,Wind,Makkah,3.6571828264641733,2018,2019,Under Construction
+Project_97,Wind,Aseer,4.4958402737676275,2015,2023,Tendered
+Project_98,Wind,Madinah,4.446723478899075,2022,2017,Under Construction
+Project_99,Solar,Eastern,3.921390174702357,2017,2018,Installed

@@ -1,0 +1,55 @@
+HYPERPARAMETER TUNING RESULTS
+==================================================
+
+Tuning Date: 2025-11-12 17:41:55.277947
+
+BEST PARAMETERS
+--------------------
+max_depth: None
+max_features: sqrt
+min_samples_leaf: 2
+min_samples_split: 5
+n_estimators: 100
+
+Best CV Score: 0.5875
+Test Set Accuracy: 0.4000
+
+TOP 10 PARAMETER COMBINATIONS
+------------------------------
+
+1. Score: 0.5875 (±0.0637)
+   Parameters: {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 5, 'n_estimators': 100}
+
+2. Score: 0.5875 (±0.0848)
+   Parameters: {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 10, 'n_estimators': 200}
+
+3. Score: 0.5875 (±0.0637)
+   Parameters: {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 4, 'min_samples_split': 10, 'n_estimators': 50}
+
+4. Score: 0.5875 (±0.0637)
+   Parameters: {'max_depth': None, 'max_features': 'log2', 'min_samples_leaf': 2, 'min_samples_split': 5, 'n_estimators': 100}
+
+5. Score: 0.5875 (±0.0848)
+   Parameters: {'max_depth': None, 'max_features': 'log2', 'min_samples_leaf': 2, 'min_samples_split': 10, 'n_estimators': 200}
+
+6. Score: 0.5875 (±0.0637)
+   Parameters: {'max_depth': None, 'max_features': 'log2', 'min_samples_leaf': 4, 'min_samples_split': 10, 'n_estimators': 50}
+
+7. Score: 0.5875 (±0.0637)
+   Parameters: {'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 5, 'n_estimators': 100}
+
+8. Score: 0.5875 (±0.0848)
+   Parameters: {'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 10, 'n_estimators': 200}
+
+9. Score: 0.5875 (±0.0637)
+   Parameters: {'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 4, 'min_samples_split': 10, 'n_estimators': 50}
+
+10. Score: 0.5875 (±0.0637)
+   Parameters: {'max_depth': 10, 'max_features': 'log2', 'min_samples_leaf': 2, 'min_samples_split': 5, 'n_estimators': 100}
+
+BEST MODEL FEATURE IMPORTANCE
+------------------------------
+       feature  importance
+   Capacity_GW    0.429970
+Region_encoded    0.306665
+Tendering_Year    0.263364
